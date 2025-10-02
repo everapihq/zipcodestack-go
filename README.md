@@ -2,6 +2,7 @@
 
 Go client for the `zipcodestack.com` API.
 
+- Website [zipcodestack.com](https://zipcodestack.com)
 - Docs: [`https://zipcodestack.com/docs/`](https://zipcodestack.com/docs/)
 
 ### Install
